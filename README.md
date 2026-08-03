@@ -13,7 +13,7 @@
 <!-- TEXTO ANIMADO -->
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=18&duration=2600&pause=800&color=FFFFFF&center=true&vCenter=true&width=1100&lines=Desenvolvimento+de+sistemas+modernos+e+escal%C3%A1veis;Automa%C3%A7%C3%B5es+inteligentes+com+IA+e+n8n;Node.js%2C+C%23+.NET+e+arquiteturas+escal%C3%A1veis"
+    src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=18&duration=2600&pause=800&color=FFFFFF&center=true&vCenter=true&width=1100&lines=Desenvolvimento+de+sistemas+modernos+e+escal%C3%A1veis;Automa%C3%A7%C3%B5es+inteligentes+com+IA+e+n8n;Node.js%2C+C%23+.NET%2C+Flutter+e+arquiteturas+escal%C3%A1veis"
     alt="Texto animado"
   />
 </p>
@@ -53,6 +53,7 @@
   <li><b>Perfil:</b> Construo aplicações completas, do backend ao frontend, com arquitetura limpa e escalável.</li>
   <li><b>Backend:</b> APIs REST com <b>Node.js</b>, <b>NestJS</b>, <b>Express</b> e <b>C# .NET</b>.</li>
   <li><b>Frontend:</b> Interfaces modernas com <b>React</b> e <b>Next.js</b>.</li>
+  <li><b>Mobile:</b> Aplicativos multiplataforma com <b>Flutter</b>.</li>
   <li><b>UI:</b> Estilização com <b>Tailwind CSS</b>.</li>
   <li><b>Bancos:</b> PostgreSQL, MySQL e MongoDB.</li>
   <li><b>Local:</b> Brasil — <b>remoto</b>, <b>híbrido</b> ou <b>presencial</b>.</li>
@@ -66,6 +67,7 @@ const iagoBruno = {
     "Node.js, NestJS e C# .NET",
     "APIs REST e arquitetura escalável",
     "React e Next.js",
+    "Flutter para apps multiplataforma",
     "TypeScript e JavaScript",
     "Integrações, dashboards e sistemas web"
   ],
@@ -86,6 +88,7 @@ const iagoBruno = {
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
 <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white" />
+<img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
 
 <h3>🎨 Frontend</h3>
 
@@ -94,6 +97,11 @@ const iagoBruno = {
 <img src="https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+
+<h3>📱 Mobile</h3>
+
+<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
+<img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
 
 <h3>🧱 Backend</h3>
 
@@ -152,6 +160,12 @@ const iagoBruno = {
 </tr>
 
 <tr>
+<td><b>Mobile</b></td>
+<td align="center"><b>75%</b></td>
+<td>Flutter, Dart</td>
+</tr>
+
+<tr>
 <td><b>Banco de Dados</b></td>
 <td align="center"><b>82%</b></td>
 <td>Modelagem e performance</td>
@@ -177,6 +191,7 @@ Cargos:
 - Desenvolvedor Full Stack
 - Desenvolvedor Backend (.NET / Node.js)
 - Desenvolvedor Frontend
+- Desenvolvedor Mobile (Flutter)
 
 Modelo:
 - Remoto
