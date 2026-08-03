@@ -161,7 +161,7 @@ const iagoBruno = {
 
 <tr>
 <td><b>Mobile</b></td>
-<td align="center"><b>75%</b></td>
+<td align="center"><b>89%</b></td>
 <td>Flutter, Dart</td>
 </tr>
 
