@@ -13,7 +13,7 @@
 <!-- TEXTO ANIMADO -->
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=18&duration=2600&pause=800&color=FFFFFF&center=true&vCenter=true&width=1100&lines=Desenvolvimento+de+sistemas+modernos+e+escal%C3%A1veis;Automa%C3%A7%C3%B5es+inteligentes+com+IA+e+n8n;Node.js%2C+C%23+.NET%2C+Flutter+e+arquiteturas+escal%C3%A1veis"
+    src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=18&duration=2600&pause=800&color=FFFFFF&center=true&vCenter=true&width=1100&lines=Desenvolvimento+de+sistemas+modernos+e+escal%C3%A1veis;Automa%C3%A7%C3%B5es+inteligentes+com+IA+e+n8n;Node.js%2C+Flutter+e+arquiteturas+escal%C3%A1veis"
     alt="Texto animado"
   />
 </p>
@@ -51,7 +51,7 @@
 <ul>
   <li><b>Atuação:</b> Desenvolvedor <b>Full Stack</b></li>
   <li><b>Perfil:</b> Construo aplicações completas, do backend ao frontend, com arquitetura limpa e escalável.</li>
-  <li><b>Backend:</b> APIs REST com <b>Node.js</b>, <b>NestJS</b>, <b>Express</b> e <b>C# .NET</b>.</li>
+  <li><b>Backend:</b> APIs REST com <b>Node.js</b>, <b>NestJS</b>, <b>Express</b>.</li>
   <li><b>Frontend:</b> Interfaces modernas com <b>React</b> e <b>Next.js</b>.</li>
   <li><b>Mobile:</b> Aplicativos multiplataforma com <b>Flutter</b>.</li>
   <li><b>UI:</b> Estilização com <b>Tailwind CSS</b>.</li>
@@ -64,10 +64,10 @@ const iagoBruno = {
   cargo: "Desenvolvedor Full Stack",
 
   foco: [
-    "Node.js, NestJS e C# .NET",
+    "Node.js, NestJS",
     "APIs REST e arquitetura escalável",
     "React e Next.js",
-    "Flutter para apps multiplataforma",
+    "Flutter para apps mobile",
     "TypeScript e JavaScript",
     "Integrações, dashboards e sistemas web"
   ],
@@ -150,7 +150,7 @@ const iagoBruno = {
 <tr>
 <td><b>Backend</b></td>
 <td align="center"><b>90%</b></td>
-<td>Node.js, NestJS, C# .NET, APIs REST</td>
+<td>Node.js, NestJS, APIs REST</td>
 </tr>
 
 <tr>
