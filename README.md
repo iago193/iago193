@@ -150,7 +150,7 @@ const iagoBruno = {
 <tr>
 <td><b>Backend</b></td>
 <td align="center"><b>90%</b></td>
-<td>Node.js, NestJS, APIs REST</td>
+<td>Node.js, C# .NET</td>
 </tr>
 
 <tr>
