@@ -44,7 +44,7 @@
 <ul>
   <li><b>Atuação:</b> Desenvolvedor <b>Full Stack</b></li>
   <li><b>Perfil:</b> Construo aplicações completas, do modelo de dados à interface, com arquitetura limpa e escalável.</li>
-  <li><b>Backend:</b> APIs REST com <b>Node.js</b>, <b>NestJS</b>, <b>Express</b> e <b>Java (Spring Boot)</b>.</li>
+  <li><b>Backend:</b> APIs REST com <b>Node.js</b>, <b>NestJS</b>, <b>Express</b>, <b>Java,</b> e <b> Spring Boot</b>.</li>
   <li><b>Frontend:</b> Interfaces modernas com <b>React</b> e <b>Next.js</b>.</li>
   <li><b>Mobile:</b> Aplicativos multiplataforma com <b>Flutter</b>.</li>
   <li><b>UI:</b> Estilização com <b>Tailwind CSS</b>.</li>
